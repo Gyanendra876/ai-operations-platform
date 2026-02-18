@@ -15,7 +15,6 @@ let embeddingPipeline;
 // --- Initialize embedding pipeline ---
 async function initEmbeddingPipeline() {
   embeddingPipeline = await pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2"); 
-  // note: "feature-extraction" is the correct supported task
 }
 initEmbeddingPipeline();
 
